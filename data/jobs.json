@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T23:40+03:00",
-  "updatedLabel": "23.12.2026 23:40",
+  "updatedAt": "2026-12-23T23:55+03:00",
+  "updatedLabel": "23.12.2026 23:55",
   "schedule": "Pazartesi, Çarşamba, Cuma • 09:00 (İstanbul)",
-  "totalCount": 8,
+  "totalCount": 10,
   "counts": {
-    "ben": 6,
-    "abim": 7,
+    "ben": 8,
+    "abim": 9,
     "kardesim": 0,
     "kardesimFuture": 3,
     "urgent": 3
@@ -34,7 +34,7 @@
     {
       "name": "İşin Olsa",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Kamu İşçi Alımı",
@@ -49,8 +49,9 @@
     },
     {
       "name": "Memurlar.net İlan",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "quickLinks": [
@@ -294,6 +295,52 @@
       "source": "Memurlar.net",
       "url": "https://ilan.memurlar.net/ilan/87270/diyanet-20-personel-alacak.html",
       "applyHint": "İlan Detayı",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "40e89bc6011c",
+      "title": "Kırşehir Ahi Evran Üniversitesi KPSS 2026/2 İle 21 Personel Alacak",
+      "institution": "İşin Olsa",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Kırşehir Ahi Evran Üniversitesi KPSS 2026/2 ile 21 personel alacak. 16 bölüm şartsız kontenjan, mezuniyet şartları ve ÖSYM tercih kodları.",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-23",
+      "source": "İşin Olsa",
+      "url": "https://www.isinolsa.com/kirsehir-ahi-evran-universitesi-kpss-2026-2-ile-21-personel-alacak/",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "ef45910f3786",
+      "title": "Sağlık Bakanlığı İşçi Maaşları 2027 Belli Oldu! İlandaki 15. Maddeye Dikkat",
+      "institution": "İşin Olsa",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Güvenlik",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Sağlık Bakanlığı 8.939 işçi alımında 2027 başlangıç maaşları belli oldu. Temizlik, güvenlik ve klinik destek elemanı net ücretleri ve ek ödemeler.",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-23",
+      "source": "İşin Olsa",
+      "url": "https://www.isinolsa.com/saglik-bakanligi-isci-maaslari-2027-belli-oldu-ilandaki-15-maddeye-dikkat/",
+      "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
     }
