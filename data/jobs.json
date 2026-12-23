@@ -1,0 +1,301 @@
+{
+  "updatedAt": "2026-12-23T23:40+03:00",
+  "updatedLabel": "23.12.2026 23:40",
+  "schedule": "Pazartesi, Çarşamba, Cuma • 09:00 (İstanbul)",
+  "totalCount": 8,
+  "counts": {
+    "ben": 6,
+    "abim": 7,
+    "kardesim": 0,
+    "kardesimFuture": 3,
+    "urgent": 3
+  },
+  "sources": [
+    {
+      "name": "Google News • KPSS Tercih",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Google News • İstanbul Kamu",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Google News • Karabük İlan",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google News • Türkiye Geneli",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "İşin Olsa",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Kamu İşçi Alımı",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 520: <none>"
+    },
+    {
+      "name": "ÖSYM",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Memurlar.net İlan",
+      "ok": true,
+      "count": 3
+    }
+  ],
+  "quickLinks": [
+    {
+      "label": "ÖSYM AİS",
+      "url": "https://ais.osym.gov.tr",
+      "desc": "KPSS tercih"
+    },
+    {
+      "label": "Kariyer Kapısı",
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "desc": "Kamu 4/B"
+    },
+    {
+      "label": "İŞKUR e-Şube",
+      "url": "https://esube.iskur.gov.tr",
+      "desc": "Kamu & özel işçi"
+    },
+    {
+      "label": "İBB Kariyer",
+      "url": "https://kariyer.ibb.istanbul",
+      "desc": "İstanbul belediye"
+    },
+    {
+      "label": "Kariyer.net Karabük",
+      "url": "https://www.kariyer.net/karabuk-is-ilanlari",
+      "desc": "Özel sektör"
+    },
+    {
+      "label": "Kariyer.net İST ÖGG",
+      "url": "https://www.kariyer.net/is-ilanlari/istanbul+guvenlik-gorevlisi",
+      "desc": "Güvenlik"
+    },
+    {
+      "label": "Eleman.net Karabük",
+      "url": "https://www.eleman.net/karabuk-is-ilanlari",
+      "desc": "Şoför/Elektrik"
+    },
+    {
+      "label": "Teknopark İstanbul",
+      "url": "https://www.teknoparkistanbul.com.tr",
+      "desc": "BT / Staj"
+    },
+    {
+      "label": "Stajyeri.net",
+      "url": "https://stajyeri.net",
+      "desc": "17 yaş / Staj"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "seed-marmara-sofor",
+      "title": "Marmara Üniversitesi — Destek Personeli (Şoför, 3 Erkek)",
+      "institution": "Marmara Üniversitesi Rektörlüğü",
+      "cities": [
+        "İstanbul"
+      ],
+      "category": "Şoför",
+      "profiles": [
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Lise mezunu, 2026 KPSS P94, B/E veya yeni tip D ehliyet, en az 2 yıl SGK belgeli şoförlük deneyimi, 35 yaş altı.",
+      "notes": [
+        "Sadece online YETMİYOR: çıktı ve belgeleri 25 Aralık 13:00'e kadar Göztepe Yerleşkesi'ne şahsen teslim et!",
+        "Ben aktif lisans öğrencisi olduğu için başvuramaz."
+      ],
+      "deadline": "2026-12-25",
+      "published": "2026-12-15",
+      "source": "Kariyer Kapısı",
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "applyHint": "Kariyer Kapısı + Şahsen",
+      "pinned": true,
+      "urgent": true
+    },
+    {
+      "id": "seed-kpss-2026-2",
+      "title": "KPSS-2026/2 Merkezi Yerleştirme Tercihleri (568 Lise Kadrosu)",
+      "institution": "ÖSYM",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": true,
+      "requirement": "329'u 2001 genel lise kodlu olmak üzere 568 ortaöğretim kadrosu (Destek, Hizmetli, Şoför, Teknisyen vb.). Tercih ücreti YOK (ücretsiz).",
+      "notes": [
+        "Yarın 23:59'da kapanıyor — Ben (84+ P94) için en kritik fırsat!",
+        "Kardeşim (17 yaş, mezun değil) bu dönem tercih yapamaz."
+      ],
+      "deadline": "2026-12-24",
+      "published": "2026-12-17",
+      "source": "ÖSYM",
+      "url": "https://ais.osym.gov.tr",
+      "applyHint": "ÖSYM AİS'ten Tercih Yap",
+      "pinned": true,
+      "urgent": true
+    },
+    {
+      "id": "seed-siber-guvenlik-2026",
+      "title": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı — 255 Sözleşmeli Personel",
+      "institution": "Siber Güvenlik Başkanlığı",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": true,
+      "requirement": "Ortaöğretim için 2026 KPSS P94 ≥ 60 puan: Teknisyen (İklimlendirme, Kuvvetli Akım, Tesisat vb.) ve Destek Personeli (Şoför, Temizlik, Güvenlik). Sözlü/uygulamalı sınav (3 katı).",
+      "notes": [
+        "Görev yeri Ankara merkezli; Türkiye geneli başvuruya açık."
+      ],
+      "deadline": "2026-12-25",
+      "published": "2026-12-15",
+      "source": "Kariyer Kapısı",
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "applyHint": "Kariyer Kapısı (e-Devlet)",
+      "pinned": true,
+      "urgent": true
+    },
+    {
+      "id": "seed-saglik-isci-ist",
+      "title": "Sağlık Bakanlığı — Sürekli İşçi Alımı (İstanbul: 1.458 Kontenjan)",
+      "institution": "Sağlık Bakanlığı (İŞKUR Kura)",
+      "cities": [
+        "İstanbul"
+      ],
+      "category": "Temizlik / Destek",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "İstanbul için: 1.351 Temizlik Görevlisi, 42 Silahsız Güvenlik Görevlisi, 65 Klinik Destek Elemanı. KPSS şartı YOK, noter kurası.",
+      "notes": [
+        "ADNKS'de İstanbul ikamet şartı var (Karabük bu alımda kontenjan dışı)."
+      ],
+      "deadline": "2026-12-28",
+      "published": "2026-12-22",
+      "source": "İŞKUR",
+      "url": "https://esube.iskur.gov.tr",
+      "applyHint": "İŞKUR e-Şube'den Başvur",
+      "pinned": true,
+      "urgent": false
+    },
+    {
+      "id": "seed-devlet-arsivleri-ist",
+      "title": "Devlet Arşivleri Başkanlığı — 30 Sözleşmeli Personel (28'i İstanbul)",
+      "institution": "T.C. Cumhurbaşkanlığı Devlet Arşivleri",
+      "cities": [
+        "İstanbul"
+      ],
+      "category": "Temizlik / Destek",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": true,
+      "requirement": "İstanbul Kâğıthane: Lise Temizlik Personeli (4 kişi — 2001), Bahçıvan (1), Elektrik/Tesisat/İnşaat/Metal/Ahşap Teknisyenleri (12). 2026 KPSS P94 ≥ 60, 3 katı mülakat.",
+      "notes": [
+        "Güvenlik (silahlı) kadroları Önlisans (P93) istediği için lise mezunlarına kapalı.",
+        "Elektrik Teknisyeni kadrosu Kardeşim mezun olduktan sonra hedefleyebileceği güzel bir örnek."
+      ],
+      "deadline": "2026-12-31",
+      "published": "2026-12-21",
+      "source": "Kariyer Kapısı",
+      "url": "https://kariyerkapisi.gov.tr/isealim",
+      "applyHint": "Kariyer Kapısı (e-Devlet)",
+      "pinned": true,
+      "urgent": false
+    },
+    {
+      "id": "3c9b4405da22",
+      "title": "Türkiye İlaç ve Tıbbi Cihaz Kurumu 15 Personel Alımı Yapıyor",
+      "institution": "İşin Olsa",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Türkiye İlaç ve Tıbbi Cihaz Kurumu KPSS 2026/2 ile 15 personel alacak. Büro personeli, mühendis ve diğer kadroların tercih şartları ve nitelik kodları.",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-23",
+      "source": "İşin Olsa",
+      "url": "https://www.isinolsa.com/turkiye-ilac-ve-tibbi-cihaz-kurumu-15-personel-alimi-yapiyor/",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "dd5946c87432",
+      "title": "Devlet Malzeme Ofisi 16 Personel Alımı Yapılacak!",
+      "institution": "İşin Olsa",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Devlet Malzeme Ofisi KPSS 2026/2 ile Ankara ve Kayseri'de 16 personel alacak. Mühendis, uzman yardımcısı, tekniker ve programcı alımı şartları.",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-23",
+      "source": "İşin Olsa",
+      "url": "https://www.isinolsa.com/devlet-malzeme-ofisi-16-personel-alimi-yapilacak/",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "91ea6d9f1cc7",
+      "title": "Diyanet 20 Personel Alacak",
+      "institution": "Memurlar.net İlan",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Diyanet / İHL",
+      "profiles": [
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Şartlar, KPSS tabanı ve son başvuru tarihi için ilanı inceleyin.",
+      "notes": [
+        "DHBT (KPSSP122) şartı olabilir"
+      ],
+      "deadline": null,
+      "published": "2026-12-23",
+      "source": "Memurlar.net",
+      "url": "https://ilan.memurlar.net/ilan/87270/diyanet-20-personel-alacak.html",
+      "applyHint": "İlan Detayı",
+      "pinned": false,
+      "urgent": false
+    }
+  ]
+}
