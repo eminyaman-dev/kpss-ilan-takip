@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-23T23:55+03:00",
-  "updatedLabel": "23.12.2026 23:55",
+  "updatedAt": "2026-12-25T15:53+03:00",
+  "updatedLabel": "25.12.2026 15:53",
   "schedule": "Pazartesi, Çarşamba, Cuma • 09:00 (İstanbul)",
-  "totalCount": 10,
+  "totalCount": 11,
   "counts": {
-    "ben": 8,
-    "abim": 9,
+    "ben": 9,
+    "abim": 10,
     "kardesim": 0,
-    "kardesimFuture": 3,
+    "kardesimFuture": 2,
     "urgent": 3
   },
   "sources": [
     {
       "name": "Google News • KPSS Tercih",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Google News • İstanbul Kamu",
@@ -29,12 +29,12 @@
     {
       "name": "Google News • Türkiye Geneli",
       "ok": true,
-      "count": 11
+      "count": 13
     },
     {
       "name": "İşin Olsa",
       "ok": true,
-      "count": 3
+      "count": 0
     },
     {
       "name": "Kamu İşçi Alımı",
@@ -128,28 +128,27 @@
       "urgent": true
     },
     {
-      "id": "seed-kpss-2026-2",
-      "title": "KPSS-2026/2 Merkezi Yerleştirme Tercihleri (568 Lise Kadrosu)",
-      "institution": "ÖSYM",
+      "id": "seed-saglik-isci-ist",
+      "title": "Sağlık Bakanlığı — Sürekli İşçi Alımı (İstanbul: 1.458 Kontenjan)",
+      "institution": "Sağlık Bakanlığı (İŞKUR Kura)",
       "cities": [
-        "Türkiye Geneli"
+        "İstanbul"
       ],
-      "category": "ÖSYM Tercih",
+      "category": "Temizlik / Destek",
       "profiles": [
         "ben",
         "abim"
       ],
-      "futureForKardesim": true,
-      "requirement": "329'u 2001 genel lise kodlu olmak üzere 568 ortaöğretim kadrosu (Destek, Hizmetli, Şoför, Teknisyen vb.). Tercih ücreti YOK (ücretsiz).",
+      "futureForKardesim": false,
+      "requirement": "İstanbul için: 1.351 Temizlik Görevlisi, 42 Silahsız Güvenlik Görevlisi, 65 Klinik Destek Elemanı. KPSS şartı YOK, noter kurası.",
       "notes": [
-        "Yarın 23:59'da kapanıyor — Ben (84+ P94) için en kritik fırsat!",
-        "Kardeşim (17 yaş, mezun değil) bu dönem tercih yapamaz."
+        "ADNKS'de İstanbul ikamet şartı var (Karabük bu alımda kontenjan dışı)."
       ],
-      "deadline": "2026-12-24",
-      "published": "2026-12-17",
-      "source": "ÖSYM",
-      "url": "https://ais.osym.gov.tr",
-      "applyHint": "ÖSYM AİS'ten Tercih Yap",
+      "deadline": "2026-12-28",
+      "published": "2026-12-22",
+      "source": "İŞKUR",
+      "url": "https://esube.iskur.gov.tr",
+      "applyHint": "İŞKUR e-Şube'den Başvur",
       "pinned": true,
       "urgent": true
     },
@@ -179,31 +178,6 @@
       "urgent": true
     },
     {
-      "id": "seed-saglik-isci-ist",
-      "title": "Sağlık Bakanlığı — Sürekli İşçi Alımı (İstanbul: 1.458 Kontenjan)",
-      "institution": "Sağlık Bakanlığı (İŞKUR Kura)",
-      "cities": [
-        "İstanbul"
-      ],
-      "category": "Temizlik / Destek",
-      "profiles": [
-        "ben",
-        "abim"
-      ],
-      "futureForKardesim": false,
-      "requirement": "İstanbul için: 1.351 Temizlik Görevlisi, 42 Silahsız Güvenlik Görevlisi, 65 Klinik Destek Elemanı. KPSS şartı YOK, noter kurası.",
-      "notes": [
-        "ADNKS'de İstanbul ikamet şartı var (Karabük bu alımda kontenjan dışı)."
-      ],
-      "deadline": "2026-12-28",
-      "published": "2026-12-22",
-      "source": "İŞKUR",
-      "url": "https://esube.iskur.gov.tr",
-      "applyHint": "İŞKUR e-Şube'den Başvur",
-      "pinned": true,
-      "urgent": false
-    },
-    {
       "id": "seed-devlet-arsivleri-ist",
       "title": "Devlet Arşivleri Başkanlığı — 30 Sözleşmeli Personel (28'i İstanbul)",
       "institution": "T.C. Cumhurbaşkanlığı Devlet Arşivleri",
@@ -227,6 +201,29 @@
       "url": "https://kariyerkapisi.gov.tr/isealim",
       "applyHint": "Kariyer Kapısı (e-Devlet)",
       "pinned": true,
+      "urgent": false
+    },
+    {
+      "id": "f396efd3c568",
+      "title": "Memur | İstanbul | KPSS-2013/2",
+      "institution": "Memurlar.Net",
+      "cities": [
+        "İstanbul"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Memur | İstanbul | KPSS-2013/2 Memurlar.Net",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-24",
+      "source": "Memurlar.Net",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWxtYkJIaThiOXZydWtMbjBybHlHczNVUkxOZFRSWl82SzB1NC11NlBKTDU2Skk0d3JqOTBUR1RESjM0VDlTdjJfMW0xcVNnLTFENlJaZUNkWXZvUERHRkcwR2E2QlhQazh4Z1VLdEVLdlhiM2ZRcVNvMWFSZmdyNA?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
       "urgent": false
     },
     {
@@ -340,6 +337,29 @@
       "published": "2026-12-23",
       "source": "İşin Olsa",
       "url": "https://www.isinolsa.com/saglik-bakanligi-isci-maaslari-2027-belli-oldu-ilandaki-15-maddeye-dikkat/",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "b6bbdf6015a8",
+      "title": "KPSS 2026/2 tercih sonuçları ne zaman? Merkezi atama son gün",
+      "institution": "Sporx.com",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "KPSS 2026/2 tercih sonuçları ne zaman? Merkezi atama son gün Sporx.com",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-23",
+      "source": "Sporx.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlY4ZURfSThDSGJVSW1NREtmUkZ1amJEMGxHdjVwM1lwLU9kVlpZbDl3YU5hUUNVckpoMHBTUmhEM2x1alV4a1F5bGs0V2RmRXlOaERYdEQ1TUlRNnZZbXpEWF9EU3J3b0ZtOWlKc0ktaklXN3FaNVY5ZXpTeW54UW41TlZjTldaZXkyUTRWMzdKSmFVMG9WUE51eUtmZHdTS3UtZC0xTXR6em02YWJpOUZUaDR4X09NUXdiS1dlbkNnR1lhbmUyRnpn?oc=5",
       "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
