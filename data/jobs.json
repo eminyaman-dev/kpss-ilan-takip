@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-25T15:53+03:00",
-  "updatedLabel": "25.12.2026 15:53",
+  "updatedAt": "2026-12-28T18:15+03:00",
+  "updatedLabel": "28.12.2026 18:15",
   "schedule": "Pazartesi, Çarşamba, Cuma • 09:00 (İstanbul)",
-  "totalCount": 11,
+  "totalCount": 12,
   "counts": {
-    "ben": 9,
+    "ben": 11,
     "abim": 10,
     "kardesim": 0,
-    "kardesimFuture": 2,
-    "urgent": 3
+    "kardesimFuture": 1,
+    "urgent": 2
   },
   "sources": [
     {
       "name": "Google News • KPSS Tercih",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "Google News • İstanbul Kamu",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Google News • Karabük İlan",
@@ -29,12 +29,12 @@
     {
       "name": "Google News • Türkiye Geneli",
       "ok": true,
-      "count": 13
+      "count": 7
     },
     {
       "name": "İşin Olsa",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "name": "Kamu İşçi Alımı",
@@ -103,31 +103,6 @@
   ],
   "jobs": [
     {
-      "id": "seed-marmara-sofor",
-      "title": "Marmara Üniversitesi — Destek Personeli (Şoför, 3 Erkek)",
-      "institution": "Marmara Üniversitesi Rektörlüğü",
-      "cities": [
-        "İstanbul"
-      ],
-      "category": "Şoför",
-      "profiles": [
-        "abim"
-      ],
-      "futureForKardesim": false,
-      "requirement": "Lise mezunu, 2026 KPSS P94, B/E veya yeni tip D ehliyet, en az 2 yıl SGK belgeli şoförlük deneyimi, 35 yaş altı.",
-      "notes": [
-        "Sadece online YETMİYOR: çıktı ve belgeleri 25 Aralık 13:00'e kadar Göztepe Yerleşkesi'ne şahsen teslim et!",
-        "Ben aktif lisans öğrencisi olduğu için başvuramaz."
-      ],
-      "deadline": "2026-12-25",
-      "published": "2026-12-15",
-      "source": "Kariyer Kapısı",
-      "url": "https://kariyerkapisi.gov.tr/isealim",
-      "applyHint": "Kariyer Kapısı + Şahsen",
-      "pinned": true,
-      "urgent": true
-    },
-    {
       "id": "seed-saglik-isci-ist",
       "title": "Sağlık Bakanlığı — Sürekli İşçi Alımı (İstanbul: 1.458 Kontenjan)",
       "institution": "Sağlık Bakanlığı (İŞKUR Kura)",
@@ -149,31 +124,6 @@
       "source": "İŞKUR",
       "url": "https://esube.iskur.gov.tr",
       "applyHint": "İŞKUR e-Şube'den Başvur",
-      "pinned": true,
-      "urgent": true
-    },
-    {
-      "id": "seed-siber-guvenlik-2026",
-      "title": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı — 255 Sözleşmeli Personel",
-      "institution": "Siber Güvenlik Başkanlığı",
-      "cities": [
-        "Türkiye Geneli"
-      ],
-      "category": "Kamu / Genel",
-      "profiles": [
-        "ben",
-        "abim"
-      ],
-      "futureForKardesim": true,
-      "requirement": "Ortaöğretim için 2026 KPSS P94 ≥ 60 puan: Teknisyen (İklimlendirme, Kuvvetli Akım, Tesisat vb.) ve Destek Personeli (Şoför, Temizlik, Güvenlik). Sözlü/uygulamalı sınav (3 katı).",
-      "notes": [
-        "Görev yeri Ankara merkezli; Türkiye geneli başvuruya açık."
-      ],
-      "deadline": "2026-12-25",
-      "published": "2026-12-15",
-      "source": "Kariyer Kapısı",
-      "url": "https://kariyerkapisi.gov.tr/isealim",
-      "applyHint": "Kariyer Kapısı (e-Devlet)",
       "pinned": true,
       "urgent": true
     },
@@ -201,7 +151,7 @@
       "url": "https://kariyerkapisi.gov.tr/isealim",
       "applyHint": "Kariyer Kapısı (e-Devlet)",
       "pinned": true,
-      "urgent": false
+      "urgent": true
     },
     {
       "id": "f396efd3c568",
@@ -222,6 +172,51 @@
       "published": "2026-12-24",
       "source": "Memurlar.Net",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZWxtYkJIaThiOXZydWtMbjBybHlHczNVUkxOZFRSWl82SzB1NC11NlBKTDU2Skk0d3JqOTBUR1RESjM0VDlTdjJfMW0xcVNnLTFENlJaZUNkWXZvUERHRkcwR2E2QlhQazh4Z1VLdEVLdlhiM2ZRcVNvMWFSZmdyNA?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "114bece9b4df",
+      "title": "Destek Personeli (Şoför) | İstanbul | KPSS-2024/4",
+      "institution": "Memurlar.Net",
+      "cities": [
+        "İstanbul"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Destek Personeli (Şoför) | İstanbul | KPSS-2024/4 Memurlar.Net",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-24",
+      "source": "Memurlar.Net",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVRaanNjMnRYWGVpcVIxOERGWDZXVktOUVJfSnkzdjZNTlg0OXl3bktOQmZmNjZiZGU2bTRnQzVrZXNQTTVpdjkyR3NZYmNmMHdpQ3Z5R3JjTU1iemFudF9kN0tyRTZXLTlRUVYtZkxCT2NOM3pDOXVIWFh5VEFOazBWMEE5MUJZdHBYbzM3SXR2Z1ZIX0xv?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "82175dd9de50",
+      "title": "KPSS 2026/2 Taban ve Tavan Puanları: Pozisyona Göre Tam Liste",
+      "institution": "KPSS 2026/2 Taban ve Tavan Puanları",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben"
+      ],
+      "futureForKardesim": false,
+      "requirement": "KPSS 2026/2 taban ve tavan puanları açıklandı. Lise, ön lisans ve lisans mezunları için 3 bin 778 kadronun pozisyona göre en düşük ve en yüksek puanları.",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-28",
+      "source": "İşin Olsa",
+      "url": "https://www.isinolsa.com/kpss-2026-2-taban-ve-tavan-puanlari-pozisyona-gore-tam-liste/",
       "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
@@ -360,6 +355,29 @@
       "published": "2026-12-23",
       "source": "Sporx.com",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlY4ZURfSThDSGJVSW1NREtmUkZ1amJEMGxHdjVwM1lwLU9kVlpZbDl3YU5hUUNVckpoMHBTUmhEM2x1alV4a1F5bGs0V2RmRXlOaERYdEQ1TUlRNnZZbXpEWF9EU3J3b0ZtOWlKc0ktaklXN3FaNVY5ZXpTeW54UW41TlZjTldaZXkyUTRWMzdKSmFVMG9WUE51eUtmZHdTS3UtZC0xTXR6em02YWJpOUZUaDR4X09NUXdiS1dlbkNnR1lhbmUyRnpn?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "60593c19c599",
+      "title": "KPSS merkezi atama tercih tarihleri 2026 | ÖSYM ile KPSS tercihleri ne zaman başlıyor, tercih kılavuzu yayımlandı mı?",
+      "institution": "Habertürk",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "KPSS merkezi atama tercih tarihleri 2026 | ÖSYM ile KPSS tercihleri ne zaman başlıyor, tercih kılavuzu yayımlandı mı? Habertürk",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-17",
+      "source": "Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWEduNzJaY3BiN0J0ZFA1SmtSZGtWeFE5ck8yMW5yNFUybWR5OW1qOGZLb2xjSGRUYTZrUWIyVUpkRmRBZE0yT1RQaXlFZzFndXFUNTFaUEQyOURySEtfbGJ6OXhPWGhyczFSSmFScVFrRnhiVGp3TWpHWGZLdUpkTkpNRnJZTURxd2F2ZDQ2U0FSdkVPdVlmRUUwSVdJWXFxbXZoN1hBcUY3MHNKUXEybEhQa3NpSXV5bmJzeXdhekZSWThRSk1HT0ZEVDNhLTdMRG1QeFlybXp6Z0NwUGJ0ZmRaOVp0dw?oc=5",
       "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
