@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-28T18:15+03:00",
-  "updatedLabel": "28.12.2026 18:15",
+  "updatedAt": "2026-12-30T16:28+03:00",
+  "updatedLabel": "30.12.2026 16:28",
   "schedule": "Pazartesi, Çarşamba, Cuma • 09:00 (İstanbul)",
-  "totalCount": 12,
+  "totalCount": 16,
   "counts": {
-    "ben": 11,
-    "abim": 10,
+    "ben": 15,
+    "abim": 13,
     "kardesim": 0,
     "kardesimFuture": 1,
-    "urgent": 2
+    "urgent": 1
   },
   "sources": [
     {
       "name": "Google News • KPSS Tercih",
       "ok": true,
-      "count": 6
+      "count": 16
     },
     {
       "name": "Google News • İstanbul Kamu",
@@ -34,7 +34,7 @@
     {
       "name": "İşin Olsa",
       "ok": true,
-      "count": 2
+      "count": 0
     },
     {
       "name": "Kamu İşçi Alımı",
@@ -49,9 +49,8 @@
     },
     {
       "name": "Memurlar.net İlan",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 0
     }
   ],
   "quickLinks": [
@@ -102,31 +101,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "seed-saglik-isci-ist",
-      "title": "Sağlık Bakanlığı — Sürekli İşçi Alımı (İstanbul: 1.458 Kontenjan)",
-      "institution": "Sağlık Bakanlığı (İŞKUR Kura)",
-      "cities": [
-        "İstanbul"
-      ],
-      "category": "Temizlik / Destek",
-      "profiles": [
-        "ben",
-        "abim"
-      ],
-      "futureForKardesim": false,
-      "requirement": "İstanbul için: 1.351 Temizlik Görevlisi, 42 Silahsız Güvenlik Görevlisi, 65 Klinik Destek Elemanı. KPSS şartı YOK, noter kurası.",
-      "notes": [
-        "ADNKS'de İstanbul ikamet şartı var (Karabük bu alımda kontenjan dışı)."
-      ],
-      "deadline": "2026-12-28",
-      "published": "2026-12-22",
-      "source": "İŞKUR",
-      "url": "https://esube.iskur.gov.tr",
-      "applyHint": "İŞKUR e-Şube'den Başvur",
-      "pinned": true,
-      "urgent": true
-    },
     {
       "id": "seed-devlet-arsivleri-ist",
       "title": "Devlet Arşivleri Başkanlığı — 30 Sözleşmeli Personel (28'i İstanbul)",
@@ -195,6 +169,97 @@
       "published": "2026-12-24",
       "source": "Memurlar.Net",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVRaanNjMnRYWGVpcVIxOERGWDZXVktOUVJfSnkzdjZNTlg0OXl3bktOQmZmNjZiZGU2bTRnQzVrZXNQTTVpdjkyR3NZYmNmMHdpQ3Z5R3JjTU1iemFudF9kN0tyRTZXLTlRUVYtZkxCT2NOM3pDOXVIWFh5VEFOazBWMEE5MUJZdHBYbzM3SXR2Z1ZIX0xv?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "55e747305a41",
+      "title": "KPSS 2026/3 tercih kılavuzu. KPSS Sağlık Bakanlığı personel alımı tercihleri başladı",
+      "institution": "NTV Haber",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "KPSS 2026/3 tercih kılavuzu. KPSS Sağlık Bakanlığı personel alımı tercihleri başladı NTV Haber",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-30",
+      "source": "NTV Haber",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUJ2VE9idktUTWhjSWxrRlhqT1UyQy1tam1QMkhQZXhJVEhESlgyeEFmMUZTdjM2T3ZsX3h5UHFEWnI1cXlINzRXSlNteXEweWZWLUpRaEVOWG15NERJbXJnbHBKNnAyT0ZsS05sc3lBZmNhbnlHTlVqOTVqOEtWMjd5RmI5eEtybzZnU0RiRml1dlprMTZmNjJLLXFxbld2UzdFUWJLemF3NDVqYUQtclFoTUJDRV93YmFTX0RFR1JfOGM4aTRZ0gHMAUFVX3lxTE1SeFFqR1c0YVdpY0x3UnJ2UXREbGF1VTRxT29PZHdSYnZVNVE0dVA2TXhlMXI4V25FSkczQUN0S2pQRTZ3UEJaTXhWeUJ0UzJ3d2cxSGZvT19kMk1hRFRFa1FSMnJzWnoyclR5eFZhQmVRR1o0VXJZVUtlTjVkZDlLSlUtT3ZUYllIVTh3VlN4a3NXR25reE9xYjBoanFrSmhGTUpaV1czZzRkZG1qTkdFLWphTG9SQ3ZUT3ZGQ2NBMkU5Q0l5VUNrU0dSRA?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "d70b68c9ac20",
+      "title": "KPSS 2026/3 NİTELİK KODLARI📍Sağlık Bakanlığı personel alımı nitelik kodları ve anlamları! 2023, 3290, 3225, 3035, 2033 nitelik kodları ve şartları listesinin tamamı",
+      "institution": "Milliyet",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben"
+      ],
+      "futureForKardesim": false,
+      "requirement": "KPSS 2026/3 NİTELİK KODLARI📍Sağlık Bakanlığı personel alımı nitelik kodları ve anlamları! 2023, 3290, 3225, 3035, 2033 nitelik kodları ve şartları listesinin tamamı Milliyet",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-30",
+      "source": "Milliyet",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeDFNUXNjS0R6RnNpek4xbzk2eGxVdWxyVjRUblBXeVpQVzcyM1lwTld4Mk1wQ25hanRxd0NHaEVaQTdqY0o4Y2ZYX0d3WnBTejI0X3pCdGRiWE45Q2JwRjk4YkpZT0ZZWGp2ajJMc2c4cUhuSHNocllmdnBVVGZwaWQ1X3RkZTlSWGNKR2ZBSjBmRmZ1SnhpX18tOGdZMnp6N2VwaF9vdWV6ZTRsMFkwWkF3V29FbjJvR2x1ZmhlRElPdGt4c3lhZHZ3RTZoOFBocGF6Y2JfOHI3amhHQjY4RS1yT1RfUWh6NklVUmJ5QnZKRHRfTW93?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "1795075df051",
+      "title": "Sağlık Bakanlığı sözleşmeli personel alımı tercihleri ne zaman, KPSS 2026-3 tercihi nasıl yapılacak?",
+      "institution": "Sözcü Gazetesi",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Sağlık Bakanlığı sözleşmeli personel alımı tercihleri ne zaman, KPSS 2026-3 tercihi nasıl yapılacak? Sözcü Gazetesi",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-29",
+      "source": "Sözcü Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONGFISWdhNVg1d1lwcHUxOTE5ZWVFNUllbW9VU1hBNGZmUWNIWDAyVjltSGhmWTNuN3E2TXByTWhlYktjS0UzWndBSTBlUmxZY2V4cnlvZkxWc0J2Z2xaSWdYaGc4U1NrMUNnTGtlckxOWmtxSVduV2xubmR1cWlJLU1BdUZlSURMT1NwVW9iZzR2NzYtdnlobDk4M2lDZXNTT0hOd0RUNlE3am5TSnVzNmJFanlkcm4wRV9pSmxURWEtaW5adWpTUXBjb3Jadw?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "a71ef489ad27",
+      "title": "Sağlık Bakanlığı KPSS tercihlerinde bu adımı atlayanların tercihleri silinecek",
+      "institution": "Yeni Şafak",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "Kamu / Genel",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Sağlık Bakanlığı KPSS tercihlerinde bu adımı atlayanların tercihleri silinecek Yeni Şafak",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-29",
+      "source": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR19XcEVPWHgyRmk5Q04wT3I1Y1hDM1BCQlpONjNmWDB0YnVhYzZLbDhwQTFNY1JwMFVpQ1M0WWcxTVNBZkNwLWFWbGhEeFp6cGlMSTNLdW1QUEUzQVEyVGhWR24tMXhyMlVTSlQ3cWxWc2c1UVM3SURkVjh1dE1yOElpVTRncmFucW9aeWRwcmZvOXF0bDZmd1FVUlo1bWpzQnVvSUpOd3ZLME5BQlctbkxxOFZmTHVXSzZmclA3ZWFELVl4TjZoME9DVQ?oc=5",
       "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
@@ -355,6 +420,29 @@
       "published": "2026-12-23",
       "source": "Sporx.com",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlY4ZURfSThDSGJVSW1NREtmUkZ1amJEMGxHdjVwM1lwLU9kVlpZbDl3YU5hUUNVckpoMHBTUmhEM2x1alV4a1F5bGs0V2RmRXlOaERYdEQ1TUlRNnZZbXpEWF9EU3J3b0ZtOWlKc0ktaklXN3FaNVY5ZXpTeW54UW41TlZjTldaZXkyUTRWMzdKSmFVMG9WUE51eUtmZHdTS3UtZC0xTXR6em02YWJpOUZUaDR4X09NUXdiS1dlbkNnR1lhbmUyRnpn?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "3c582f2c9e1b",
+      "title": "Sağlık Bakanlığı işçi alımı 2026 | İŞKUR e-Şube 8939 sürekli işçi alımı nasıl yapılır, ÖSYM kılavuzu yayımlandı mı?",
+      "institution": "Sözcü Gazetesi",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Sağlık Bakanlığı işçi alımı 2026 | İŞKUR e-Şube 8939 sürekli işçi alımı nasıl yapılır, ÖSYM kılavuzu yayımlandı mı? Sözcü Gazetesi",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-22",
+      "source": "Sözcü Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR256UlVtZEtrSFNyNlZRaWY3ZFZ6aDFTWDZZZlVWbzQ1LWxIMTRDQTBMcHJhX2YzcGRpMW1IbDhXSzA5aXM2a3V3LVdXdHcxeUFuM0ZZM2J0UFBXVEpKVkkxcjlqVFBTVG0zdEtxaVJmV25TN0RYeHNJdVlOc2p4VVpOZlR6U0t4MWtHemVCTG95S1FwVHZraEwxS2NaZDFsdmFaVF85emhhckxZY1I0OUpQajR6ZFJZbXVKcEdUNnc2SGlP?oc=5",
       "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
