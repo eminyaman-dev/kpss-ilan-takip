@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T16:28+03:00",
-  "updatedLabel": "30.12.2026 16:28",
+  "updatedAt": "2027-01-01T17:16+03:00",
+  "updatedLabel": "01.01.2027 17:16",
   "schedule": "Pazartesi, Çarşamba, Cuma • 09:00 (İstanbul)",
   "totalCount": 16,
   "counts": {
@@ -8,13 +8,13 @@
     "abim": 13,
     "kardesim": 0,
     "kardesimFuture": 1,
-    "urgent": 1
+    "urgent": 0
   },
   "sources": [
     {
       "name": "Google News • KPSS Tercih",
       "ok": true,
-      "count": 16
+      "count": 17
     },
     {
       "name": "Google News • İstanbul Kamu",
@@ -45,7 +45,7 @@
     {
       "name": "ÖSYM",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Memurlar.net İlan",
@@ -102,30 +102,29 @@
   ],
   "jobs": [
     {
-      "id": "seed-devlet-arsivleri-ist",
-      "title": "Devlet Arşivleri Başkanlığı — 30 Sözleşmeli Personel (28'i İstanbul)",
-      "institution": "T.C. Cumhurbaşkanlığı Devlet Arşivleri",
+      "id": "50ae2bd7da15",
+      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması",
+      "institution": "ÖSYM",
       "cities": [
-        "İstanbul"
+        "Türkiye Geneli"
       ],
-      "category": "Temizlik / Destek",
+      "category": "ÖSYM Tercih",
       "profiles": [
         "ben",
         "abim"
       ],
       "futureForKardesim": true,
-      "requirement": "İstanbul Kâğıthane: Lise Temizlik Personeli (4 kişi — 2001), Bahçıvan (1), Elektrik/Tesisat/İnşaat/Metal/Ahşap Teknisyenleri (12). 2026 KPSS P94 ≥ 60, 3 katı mülakat.",
+      "requirement": "Merkezi KPSS duyurusu — nitelik kodlarını (2001/İHL/alan) kılavuzdan kontrol edin.",
       "notes": [
-        "Güvenlik (silahlı) kadroları Önlisans (P93) istediği için lise mezunlarına kapalı.",
-        "Elektrik Teknisyeni kadrosu Kardeşim mezun olduktan sonra hedefleyebileceği güzel bir örnek."
+        "Kardeşim 18 yaş & mezuniyet sonrası kullanabilir"
       ],
-      "deadline": "2026-12-31",
-      "published": "2026-12-21",
-      "source": "Kariyer Kapısı",
-      "url": "https://kariyerkapisi.gov.tr/isealim",
-      "applyHint": "Kariyer Kapısı (e-Devlet)",
+      "deadline": null,
+      "published": "2027-01-01",
+      "source": "ÖSYM",
+      "url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
+      "applyHint": "ÖSYM AİS (ais.osym.gov.tr)",
       "pinned": true,
-      "urgent": true
+      "urgent": false
     },
     {
       "id": "f396efd3c568",
@@ -174,29 +173,6 @@
       "urgent": false
     },
     {
-      "id": "55e747305a41",
-      "title": "KPSS 2026/3 tercih kılavuzu. KPSS Sağlık Bakanlığı personel alımı tercihleri başladı",
-      "institution": "NTV Haber",
-      "cities": [
-        "Türkiye Geneli"
-      ],
-      "category": "ÖSYM Tercih",
-      "profiles": [
-        "ben",
-        "abim"
-      ],
-      "futureForKardesim": false,
-      "requirement": "KPSS 2026/3 tercih kılavuzu. KPSS Sağlık Bakanlığı personel alımı tercihleri başladı NTV Haber",
-      "notes": [],
-      "deadline": null,
-      "published": "2026-12-30",
-      "source": "NTV Haber",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUJ2VE9idktUTWhjSWxrRlhqT1UyQy1tam1QMkhQZXhJVEhESlgyeEFmMUZTdjM2T3ZsX3h5UHFEWnI1cXlINzRXSlNteXEweWZWLUpRaEVOWG15NERJbXJnbHBKNnAyT0ZsS05sc3lBZmNhbnlHTlVqOTVqOEtWMjd5RmI5eEtybzZnU0RiRml1dlprMTZmNjJLLXFxbld2UzdFUWJLemF3NDVqYUQtclFoTUJDRV93YmFTX0RFR1JfOGM4aTRZ0gHMAUFVX3lxTE1SeFFqR1c0YVdpY0x3UnJ2UXREbGF1VTRxT29PZHdSYnZVNVE0dVA2TXhlMXI4V25FSkczQUN0S2pQRTZ3UEJaTXhWeUJ0UzJ3d2cxSGZvT19kMk1hRFRFa1FSMnJzWnoyclR5eFZhQmVRR1o0VXJZVUtlTjVkZDlLSlUtT3ZUYllIVTh3VlN4a3NXR25reE9xYjBoanFrSmhGTUpaV1czZzRkZG1qTkdFLWphTG9SQ3ZUT3ZGQ2NBMkU5Q0l5VUNrU0dSRA?oc=5",
-      "applyHint": "Başvuru sayfası",
-      "pinned": false,
-      "urgent": false
-    },
-    {
       "id": "d70b68c9ac20",
       "title": "KPSS 2026/3 NİTELİK KODLARI📍Sağlık Bakanlığı personel alımı nitelik kodları ve anlamları! 2023, 3290, 3225, 3035, 2033 nitelik kodları ve şartları listesinin tamamı",
       "institution": "Milliyet",
@@ -214,6 +190,29 @@
       "published": "2026-12-30",
       "source": "Milliyet",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPeDFNUXNjS0R6RnNpek4xbzk2eGxVdWxyVjRUblBXeVpQVzcyM1lwTld4Mk1wQ25hanRxd0NHaEVaQTdqY0o4Y2ZYX0d3WnBTejI0X3pCdGRiWE45Q2JwRjk4YkpZT0ZZWGp2ajJMc2c4cUhuSHNocllmdnBVVGZwaWQ1X3RkZTlSWGNKR2ZBSjBmRmZ1SnhpX18tOGdZMnp6N2VwaF9vdWV6ZTRsMFkwWkF3V29FbjJvR2x1ZmhlRElPdGt4c3lhZHZ3RTZoOFBocGF6Y2JfOHI3amhHQjY4RS1yT1RfUWh6NklVUmJ5QnZKRHRfTW93?oc=5",
+      "applyHint": "Başvuru sayfası",
+      "pinned": false,
+      "urgent": false
+    },
+    {
+      "id": "6d824326e3ff",
+      "title": "Sağlık Bakanlığı personel alımı kontenjan dağılımı: KPSS-2026/3 ile Sağlık Bakanlığı sözleşmeli personel alımları en fazla hangi ilde ve şehir hastanesinde var?",
+      "institution": "Sağlık Bakanlığı personel alımı kontenjan dağılımı",
+      "cities": [
+        "Türkiye Geneli"
+      ],
+      "category": "ÖSYM Tercih",
+      "profiles": [
+        "ben",
+        "abim"
+      ],
+      "futureForKardesim": false,
+      "requirement": "Sağlık Bakanlığı personel alımı kontenjan dağılımı: KPSS-2026/3 ile Sağlık Bakanlığı sözleşmeli personel alımları en fazla hangi ilde ve şehir hastanesinde var? Yeni Şafak",
+      "notes": [],
+      "deadline": null,
+      "published": "2026-12-30",
+      "source": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOMVVyQlZ0WVpJMkJBaWd5czFBVENGandNY1B1SmdWSnRMX1Fud2ZOdEdWWmM1N0VOMktvRy1kTVdzNkxPaGZOcGdST2pxRktuZEtTRVNMWWRoSDBKNDNzN3hVVXZiZUFMZ3EzRlhIUHdwdEVrSkRuWGEyaUtTejYzeWFZRUd3M1BXMFhlRmhsMXJNWXZwazFQTVJjZk1ZRmVEM3g5UVdXN3hhMXNDNmhvdGJsVFJkOTctdnNZLVktMWpmT0hybTFGWnNabDVPYmVmclRYOVhHckw2RVVkSHhHREQ5NnBtQTBjLTd0a0F5RUZGbDlIdlljNncxSmJ6SFlMcUh3WHdvc1JpQ0c3cGVRRGlXVjRTTmNEQnhEdXB2LURQOEd2RklvQ1hwVm0?oc=5",
       "applyHint": "Başvuru sayfası",
       "pinned": false,
       "urgent": false
